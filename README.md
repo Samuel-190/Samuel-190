@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./night-landscape-with-blue-sky.jpg" alt="Banner" width="100%">
+  <img src="./night.jpg" width="100%>
 </p>
 
 # ¡Hola! Soy Samuel Lopez Osorio 👋              
