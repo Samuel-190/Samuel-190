@@ -21,11 +21,4 @@ Soy un desarrollador enfocado en aprender cada vez mas y construir soluciones te
 
 ---
 
-## 📊 Mis Estadísticas de GitHub
-
-<p align="center">
-  <img src="api?username=usuario&show_icons=" alt="Estadísticas Generales" width="48%" />
-  <img src="https://vercel.app" alt="Lenguajes más usados" width="48%" />
-</p>
-
 
