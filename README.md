@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./night.jpg" width="100%>
+  <img src="./night.jpg" alt="Banner" width="100%" >
 </p>
 
-# ¡Hola! Soy Samuel Lopez Osorio 👋              
+# ¡Hola! Soy Samuel López Osorio 👋        
 ### Tecnólogo en Análisis y Desarrollo de Software | Backend • Frontend • Fullstack 
 
 Soy un desarrollador enfocado en aprender cada vez mas y construir soluciones tecnológicas eficientes, estructuradas y escalables. Me apasiona el análisis de requerimientos, el diseño de arquitecturas de software y la optimización de código mediante la aplicación de buenas prácticas y metodologías ágiles.
