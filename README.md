@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./night-landscape-with-blue-sky.jpg" alt="Banner" width="100%">
+</p>
 # ¡Hola! Soy Samuel Lopez Osorio 👋              
 ### Tecnólogo en Análisis y Desarrollo de Software | Backend • Frontend • Fullstack 
 
